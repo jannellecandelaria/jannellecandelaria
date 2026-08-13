@@ -36,7 +36,7 @@ End-to-end analysis of 2,659 job applications across 100 data/analytics roles in
 
 ![Recruitment Funnel](https://raw.githubusercontent.com/jannellecandelaria/ph-job-market-analytics/main/page4_recruitment_funnel.png)
 
-📁 [View Repository](https://github.com/jannellecandelaria/ph-job-market-analytics) · 📄 [View Dashboard PDF](https://github.com/jannellecandelaria/ph-job-market-analytics/blob/main/PH_Job_Market_Analytics_Dashboard.pdf) · 📚 [View Build Documentation](https://jannellecandelaria.github.io/ph-job-market-analytics/docs/PowerQuery_Cleaning_Guide.html)
+📁 [View Repository](https://github.com/jannellecandelaria/ph-job-market-analytics) · 📄 [View Dashboard PDF](https://github.com/jannellecandelaria/ph-job-market-analytics/blob/main/PH_Job_Market_Analytics.pdf) · 📚 [View Build Documentation]([https://jannellecandelaria.github.io/ph-job-market-analytics/docs/PowerQuery_Cleaning_Guide.html](https://jannellecandelaria.github.io/ph-job-market-analytics/docs/))
 
 ---
 
