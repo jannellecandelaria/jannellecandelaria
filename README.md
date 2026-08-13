@@ -14,7 +14,7 @@ This portfolio documents that journey.
 
 ---
 
-### 🇵🇭 Project 1 — Philippine Data Job Market Dashboard
+### Project 1 — Philippine Data Job Market Dashboard
 
 > Power BI · Power Query · DAX · Star Schema · HR Analytics
 
